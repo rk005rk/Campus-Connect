@@ -128,7 +128,7 @@ By combining:
 
 ---
 
-## 📌 Future Scope (Optional)
+## 📌 Future Scope 
 
 - Mobile App Integration 📱  
 - Advanced AI Recommendations 🤖  
